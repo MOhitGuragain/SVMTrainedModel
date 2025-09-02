@@ -1,0 +1,20 @@
+Custom SVM Results
+Accuracy: 0.0932
+Precision: 0.0000
+Recall: 0.0000
+F1-score: 0.0000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.09      1.00      0.17        86
+    Positive       0.00      0.00      0.00       837
+
+    accuracy                           0.09       923
+   macro avg       0.05      0.50      0.09       923
+weighted avg       0.01      0.09      0.02       923
+
+Confusion Matrix:
+[[ 86   0]
+ [837   0]]
+TN=86, FP=0, FN=837, TP=0

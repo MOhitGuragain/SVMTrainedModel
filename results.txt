@@ -1,0 +1,22 @@
+Accuracy: 0.9415
+Precision: 0.9464
+Recall: 0.9916
+F1-score: 0.9685
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.85      0.45      0.59        86
+    Positive       0.95      0.99      0.97       837
+
+    accuracy                           0.94       923
+   macro avg       0.90      0.72      0.78       923
+weighted avg       0.94      0.94      0.93       923
+
+Confusion Matrix:
+[[ 39  47]
+ [  7 830]]
+True Negatives (TN): 39
+False Positives (FP): 47
+False Negatives (FN): 7
+True Positives (TP): 830
